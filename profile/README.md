@@ -1,8 +1,8 @@
-# AstitvaOS
+![AstitvaOS — Preserving knowledge. Sustaining life.](https://raw.githubusercontent.com/AstitvaOS/.github/main/profile/assets/banner.jpg)
 
-AstitvaOS aims to put an offline library on a bootable USB drive. Readers should be able to search guides and check their sources without a network, account or AI model.
+AstitvaOS is an open-source project to put a searchable library on a bootable USB drive. The goal is simple: find a guide, read it, and check the original source without an internet connection, an account, or an AI model.
 
-We are starting with a portable knowledge format and a Linux-based system with Rust userspace. These projects are in early development, not ready for emergency use.
+We’re starting with a portable knowledge format and a Linux-based system with Rust userspace. **Early development:** no release is ready for emergency use.
 
 ## Projects
 
